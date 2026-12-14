@@ -1,96 +1,139 @@
 # CHAKSHU-VYUHA
-### Intelligent Mine Subsidence Monitoring and Risk Prediction System
+### Intelligent Mine Subsidence Monitoring, Prediction and Early Warning System
 
-## Overview
+<p align="center">
+  <strong>AI • IoT • Machine Learning • Remote Sensing • Mine Safety</strong>
+</p>
 
-CHAKSHU-VYUHA is an AI and IoT-based engineering project focused on monitoring underground mine conditions and identifying potential ground instability.
+<p align="center">
+  <a href="https://chakshuvyuha.vercel.app/">🌐 Live Website</a> •
+  <a href="https://github.com/priyadharshini08r-cmyk/CHAKSHU-VYUHA">💻 GitHub Repository</a>
+</p>
 
-The system combines remote sensing, sensor-based monitoring, wireless communication and machine learning techniques to analyze subsidence-related indicators and support early risk identification.
+---
 
-## Problem
+## About the Project
 
-Underground mining activities can cause changes in geological conditions and ground stability. Detecting these changes at an early stage is challenging, particularly across large mining areas.
+**CHAKSHU-VYUHA** is an intelligent mine subsidence monitoring and risk prediction initiative that combines Artificial Intelligence, Internet of Things (IoT), remote sensing and machine learning.
 
-A monitoring approach that combines multiple data sources and intelligent analysis can support better assessment of potential subsidence risks.
+The project focuses on identifying potential ground instability in underground mining environments through multi-source data analysis, sensor-based monitoring and intelligent risk assessment.
 
-## Proposed Approach
+Its objective is to support early identification of subsidence-related risks and improve awareness of changing ground conditions.
 
-CHAKSHU-VYUHA integrates the following technologies:
+## The Problem
 
-- Satellite-based observation for surface deformation analysis.
-- Thermal data analysis for identifying temperature variations.
-- IoT sensors for monitoring physical changes.
-- Wireless communication for transmitting sensor observations.
-- Machine learning for anomaly detection and risk classification.
+Underground mining activities can affect geological stability and create potential ground subsidence risks.
 
-## Technical Architecture
+Conventional monitoring approaches can face challenges in:
+- Continuous observation of changing ground conditions.
+- Identifying abnormal ground movement.
+- Combining data from multiple monitoring sources.
+- Detecting potential risks at an early stage.
 
-### 1. Remote Sensing Analysis
-- Sentinel-1 SAR data.
-- SBAS-InSAR-based surface deformation analysis.
-- ASTER Land Surface Temperature data.
-- Split-window thermal analysis.
+An integrated and intelligent monitoring approach can help address these challenges.
 
-### 2. IoT Monitoring
-- ESP32 microcontroller.
-- MPU6050 motion sensor.
-- Conductive sensing elements.
-- RA-02 LoRa communication module.
+## Our Solution
 
-### 3. Machine Learning
-- Random Forest for risk classification.
-- Isolation Forest for anomaly detection.
-- Sensor and observation data analysis.
+CHAKSHU-VYUHA proposes an integrated framework combining:
 
-### 4. Data Visualization and Alerts
-- Monitoring dashboard.
-- Sensor data visualization.
-- Abnormal-condition identification.
-- Risk-level notifications.
+- **Remote Sensing:** Satellite-based surface deformation analysis.
+- **Thermal Analysis:** Land Surface Temperature monitoring.
+- **IoT Monitoring:** Sensor-based physical condition monitoring.
+- **Wireless Communication:** LoRa-based sensor data transmission.
+- **Artificial Intelligence:** Machine learning-based risk assessment.
+- **Early Warning:** Identification of abnormal conditions and risk indicators.
 
-## System Workflow
+## System Architecture
 
-1. Collect satellite, thermal and sensor observations.
-2. Process and analyze the collected data.
-3. Identify unusual patterns and deformation indicators.
-4. Apply machine learning techniques for risk assessment.
-5. Present monitoring results and potential warning indicators.
+The proposed system follows a multi-layer architecture:
+
+1. **Data Acquisition Layer** – Collect satellite observations and sensor readings.
+2. **Communication Layer** – Transfer sensor observations using wireless communication.
+3. **Data Processing Layer** – Process and prepare collected data for analysis.
+4. **Intelligence Layer** – Apply machine learning algorithms for anomaly detection and risk classification.
+5. **Visualization Layer** – Present monitoring information and risk indicators.
+6. **Alert Layer** – Support early identification of potentially abnormal conditions.
 
 ## Technology Stack
 
-| Area | Technologies |
+| Category | Technologies |
 |---|---|
 | Programming | Python |
 | Machine Learning | Scikit-learn |
-| Remote Sensing | Sentinel-1, ASTER |
-| IoT | ESP32 |
-| Sensors | MPU6050 |
-| Communication | LoRa RA-02 |
-| Data Analysis | NumPy, Pandas |
-| Visualization | Python visualization tools |
+| Algorithms | Random Forest, Isolation Forest |
+| Remote Sensing | Sentinel-1 SAR, ASTER |
+| Geospatial Analysis | SBAS-InSAR |
+| Microcontroller | ESP32 |
+| Motion Sensor | MPU6050 |
+| Wireless Communication | LoRa RA-02 |
+| Data Processing | NumPy, Pandas |
+| Web Deployment | Vercel |
+| Version Control | Git, GitHub |
 
-## Key Objectives
+## Core Modules
 
-- Identify potential indicators of mine subsidence.
-- Analyze surface deformation and thermal variations.
-- Monitor physical changes using IoT sensors.
-- Detect abnormal patterns using machine learning.
-- Support early identification of potential mining risks.
+### 1. Remote Sensing Analysis
+- Sentinel-1 SAR data analysis.
+- Surface deformation monitoring using SBAS-InSAR.
+- ASTER Land Surface Temperature analysis.
+- Thermal data processing.
+
+### 2. IoT-Based Monitoring
+- ESP32-based sensor integration.
+- MPU6050 motion sensing.
+- Conductive sensing elements.
+- Wireless communication through LoRa.
+
+### 3. AI-Based Risk Assessment
+- Random Forest-based risk classification.
+- Isolation Forest-based anomaly detection.
+- Data-driven identification of unusual patterns.
+
+### 4. Monitoring and Early Warning
+- Sensor data visualization.
+- Monitoring dashboard.
+- Risk indicator presentation.
+- Abnormal-condition notifications.
+
+## Expected Impact
+
+CHAKSHU-VYUHA aims to contribute to:
+
+- Improved awareness of underground mining conditions.
+- Early identification of potential subsidence indicators.
+- Intelligent analysis of monitoring data.
+- Better integration of IoT and remote sensing technologies.
+- Data-driven support for mining safety assessment.
+
+## Future Enhancements
+
+- Real-time sensor data integration.
+- Advanced geospatial analytics.
+- Improved machine learning prediction models.
+- Enhanced monitoring dashboard.
+- Automated risk notification mechanisms.
+- Experimental testing and validation in controlled environments.
 
 ## Project Status
 
-Under development.
+**Development and enhancement ongoing.**
 
-Individual modules, integration results, testing and validation will be documented as development progresses.
-
-## Future Scope
-
-- Integration of additional monitoring sensors.
-- Improved machine learning models.
-- Extended geospatial analysis.
-- Enhanced monitoring and alert interfaces.
-- Experimental validation using collected data.
+The project website is deployed. Individual software modules, hardware integration, testing and validation will be documented as they progress.
 
 ## Disclaimer
 
-CHAKSHU-VYUHA is an engineering research and development project. Its outputs are intended to support risk monitoring and assessment, not replace certified mine safety systems or professional safety decisions.
+CHAKSHU-VYUHA is an engineering research and development initiative. Its predictions and monitoring outputs are intended to support risk assessment and do not replace certified mine safety systems, geological investigations or professional safety decisions.
+
+---
+
+## Project Links
+
+🌐 **Live Website:** https://chakshuvyuha.vercel.app/
+
+
+---
+
+<p align="center">
+  <strong>CHAKSHU-VYUHA</strong><br/>
+  Intelligent Technology for Safer Mining Environments.
+</p>
